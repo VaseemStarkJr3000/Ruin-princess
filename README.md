@@ -8,9 +8,13 @@
 > A Fully Modular and Efficient Bot <br>
 
 [![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy?template=https://github.com/ShineiIchijo/Chitoge/blob/main)
-
-
 </div>
+
+<a href="https://www.linkpicture.com/view.php?img=LPic61513a99144031662813086"><img src="https://www.linkpicture.com/q/anime-js-1.gif" type="image"></a>
+
+<div align="center">
+    <h1><a href="https://youtu.be/CDR109e5tqg">Tutorial</a><h1><br>
+        <a href="https://youtu.be/CDR109e5tqg"><img src="https://news.perthchat.org/content/images/2020/11/New_Logo.png" type="image" width="150" height="100"></a></div>
 
 ## ✨ Highlights
 
