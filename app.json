@@ -1,5 +1,5 @@
 {
-  "name": "Chitoge",
+  "name": "Ruin-princess",
   "description": "A WhatsApp Bot With Rich Anime Features.",
   "keywords": [
       "bot",
@@ -11,9 +11,9 @@
       "whatsapp-sticker-bot",
       "whatsapp-botto"
   ],
-  "website": "https://github.com/ShinNouzen/Chitoge#readme",
-  "repository": "https://github.com/ShinNouzen/Chitoge.git",
-  "logo": "https://wallpapermemory.com/uploads/711/chitoge-kirisaki-wallpaper-full-hd-323316.jpg",
+  "website": "https://github.com/VaseemStarkJr3000/Ruin-princess#readme",
+  "repository": "https://github.com/VaseemStarkJr3000/Ruin-princess",
+  "logo": "https://images.alphacoders.com/229/229931.jpg",
   "success_url": "/",
   "env": {
       "PREFIX": {
@@ -47,6 +47,10 @@
       },
       "GENIUS_KEY": {
           "description": "Your access token of genius.com to fetch the lyrics",
+          "required": false
+      },
+      "RIVIEW": {
+          "description": "Your experience with the youtube video and the repo",
           "required": false
       }
   },
