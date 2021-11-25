@@ -7,7 +7,7 @@
 
 > A Fully Modular and Efficient Bot <br>
 
-[![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy?template=https://github.com/ShineiIchijo/Chitoge/blob/main)
+[![Deploy](https://www.herokucdn.com/deploy/button.png)](https://heroku.com/deploy?template=https://github.com/VaseemStarkJr3000/Ruin-princess)
 </div>
 
 <a href="https://www.linkpicture.com/view.php?img=LPic61513a99144031662813086"><img src="https://www.linkpicture.com/q/anime-js-1.gif" type="image"></a>
