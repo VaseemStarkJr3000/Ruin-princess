@@ -20,14 +20,17 @@ export default class Command extends BaseCommand {
     }
 
     run = async (M: ISimplifiedMessage): Promise<void> => {
-        
-        return void M.reply( await request.buffer(`https://images.alphacoders.com/229/229931.jpg`),
-        MessageType.image,
-                    undefined,
-                    undefined,
-                    `repo`,
-                    undefined
-                ).catch((reason: any) =>
-            M.reply(`✖ An error occurred. Please try again later.`))
-    }
+		const chitoge =
+			"http://surl.li/auhdm";
+		return void this.client.sendMessage(
+			M.from,
+			{ url: chitoge },
+			MessageType.video,
+			{
+				quoted: M.WAMessage,
+				mimetype: Mimetype.gif,
+				caption: `🌟 *Chitoge* 🌟\n\n🍀 *Description: A WhatsApp Bot With Rich Anime Features.*\n\n🌐 *URL: https://github.com/ShineiIchijo/Chitoge* \n\n 📒 *Guide: https://github.com/ShineiIchijo/Chitoge-Guides* \n`,
+			}
+		);
+	};
 }
