@@ -20,8 +20,8 @@ export default class Command extends BaseCommand {
     }
 
     run = async (M: ISimplifiedMessage): Promise<void> => {
-        // fetch result of https://waifu.pics/api/sfw/waifu from the API using axios
-        return void M.reply( await request.buffer(`https://i.pinimg.com/564x/96/eb/e1/96ebe1427aa8505cf56b110a620503a3.jpg`),
+        
+        return void M.reply( await request.buffer(`https://images.alphacoders.com/229/229931.jpg`),
         MessageType.image,
                     undefined,
                     undefined,
