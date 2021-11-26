@@ -21,7 +21,7 @@ export default class Command extends BaseCommand {
 		parsedArgs: IParsedArgs
 	): Promise<void> => {
 		const user = M.sender.jid;
-		const chitoge =
+		const Rias =
 			"https://c.tenor.com/8FOsEOt4bsQAAAAC/blush-rias-gremory.gif";
 		if (!parsedArgs.joined) {
 			const commands = this.handler.commands.keys();
@@ -39,7 +39,7 @@ export default class Command extends BaseCommand {
 			}
 			let text = `👋🏻 (💙ω💙) Konichiwa! *@${
 				user.split("@")[0]
-			}*, I'm Chitoge.\n\nMy prefix is - "${
+			}*, I'm Rias.\n\nMy prefix is - "${
 				this.client.config.prefix
 			}"\n\nThe usable commands are listed below.\n\n`;
 			const keys = Object.keys(categories);
