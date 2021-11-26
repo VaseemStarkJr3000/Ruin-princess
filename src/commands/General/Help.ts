@@ -51,7 +51,7 @@ export default class Command extends BaseCommand {
 					.join(" \n ")}\`\`\`\n\n`;
 			return void this.client.sendMessage(
 				M.from,
-				{ url: chitoge },
+				{ url: Rias },
 				MessageType.video,
 				{
 					quoted: M.WAMessage,
