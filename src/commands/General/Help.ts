@@ -22,7 +22,7 @@ export default class Command extends BaseCommand {
 	): Promise<void> => {
 		const user = M.sender.jid;
 		const Rias =
-			"https://c.tenor.com/8FOsEOt4bsQAAAAC/blush-rias-gremory.gif";
+			"http://surl.li/auhdm";
 		if (!parsedArgs.joined) {
 			const commands = this.handler.commands.keys();
 			const categories: { [key: string]: ICommand[] } = {};
