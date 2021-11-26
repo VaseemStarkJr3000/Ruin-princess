@@ -19,7 +19,7 @@ export default class Command extends BaseCommand {
 
 	run = async (M: ISimplifiedMessage): Promise<void> => {
 		const chitoge =
-			"https://c.tenor.com/hJvQ52Mb2VwAAAAC/dxd.gif";
+			"http://surl.li/auhll";
 		return void this.client.sendMessage(
 			M.from,
 			{ url: chitoge },
